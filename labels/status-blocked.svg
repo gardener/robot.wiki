@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="59.43272727272726" height="18"
+     viewBox="0 0 72.63999999999999 22">
+  <g class="parent">
+    <rect rx="4" ry="4"
+          x="1" y="1"
+          width="70.63999999999999 " height="20"
+          fill="#795548"
+          stroke-width="1" />
+    <text alignment-baseline="middle"
+          text-anchor="middle"
+          x="50%"
+          y="55%"
+          fill="#ffffff"
+          font-size="12pt"
+          style="font-family:Verdana, Geneva, sans-serif">
+      blocked
+    </text>
+  </g>
+</svg>

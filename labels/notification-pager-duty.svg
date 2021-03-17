@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="83.58545454545455" height="18"
+     viewBox="0 0 102.16 22">
+  <g class="parent">
+    <rect rx="4" ry="4"
+          x="1" y="1"
+          width="100.16 " height="20"
+          fill="#e11d21"
+          stroke-width="1" />
+    <text alignment-baseline="middle"
+          text-anchor="middle"
+          x="50%"
+          y="55%"
+          fill="#ffffff"
+          font-size="12pt"
+          style="font-family:Verdana, Geneva, sans-serif">
+      pager-duty
+    </text>
+  </g>
+</svg>

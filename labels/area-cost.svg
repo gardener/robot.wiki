@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="37.63636363636364" height="18"
+     viewBox="0 0 46.0 22">
+  <g class="parent">
+    <rect rx="4" ry="4"
+          x="1" y="1"
+          width="44.0 " height="20"
+          fill="#0052cc"
+          stroke-width="1" />
+    <text alignment-baseline="middle"
+          text-anchor="middle"
+          x="50%"
+          y="55%"
+          fill="#ffffff"
+          font-size="12pt"
+          style="font-family:Verdana, Geneva, sans-serif">
+      cost
+    </text>
+  </g>
+</svg>

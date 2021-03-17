@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="100.6690909090909" height="18"
+     viewBox="0 0 123.03999999999998 22">
+  <g class="parent">
+    <rect rx="4" ry="4"
+          x="1" y="1"
+          width="121.03999999999998 " height="20"
+          fill="#d4c5f9"
+          stroke-width="1" />
+    <text alignment-baseline="middle"
+          text-anchor="middle"
+          x="50%"
+          y="55%"
+          fill="#000000"
+          font-size="12pt"
+          style="font-family:Verdana, Geneva, sans-serif">
+      exp/beginner
+    </text>
+  </g>
+</svg>
