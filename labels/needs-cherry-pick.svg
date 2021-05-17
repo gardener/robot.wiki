@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="88.29818181818182" height="18"
+     viewBox="0 0 107.91999999999999 22">
+  <g class="parent">
+    <rect rx="4" ry="4"
+          x="1" y="1"
+          width="105.91999999999999 " height="20"
+          fill="#fef2c0"
+          stroke-width="1" />
+    <text alignment-baseline="middle"
+          text-anchor="middle"
+          x="50%"
+          y="55%"
+          fill="#000000"
+          font-size="12pt"
+          style="font-family:Verdana, Geneva, sans-serif">
+      cherry-pick
+    </text>
+  </g>
+</svg>
