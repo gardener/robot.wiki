@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="167.82545454545453" height="18"
-     viewBox="0 0 205.11999999999998 22">
+     width="81.2290909090909" height="18"
+     viewBox="0 0 99.27999999999999 22">
   <g class="parent">
     <rect rx="4" ry="4"
           x="1" y="1"
-          width="203.11999999999998 " height="20"
+          width="97.27999999999999 " height="20"
           fill="#4c38a5"
           stroke-width="1" />
     <text alignment-baseline="middle"
@@ -14,7 +14,7 @@
           fill="#ffffff"
           font-size="12pt"
           style="font-family:Verdana, Geneva, sans-serif">
-      roadmap/team-internal
+      standalone
     </text>
   </g>
 </svg>
