@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="130.4181818181818" height="18"
-     viewBox="0 0 159.39999999999998 22">
+     width="122.75999999999998" height="18"
+     viewBox="0 0 150.03999999999996 22">
   <g class="parent">
     <rect rx="4" ry="4"
           x="1" y="1"
-          width="157.39999999999998 " height="20"
+          width="148.03999999999996 " height="20"
           fill="#0052cc"
           stroke-width="1" />
     <text alignment-baseline="middle"
@@ -14,7 +14,7 @@
           fill="#ffffff"
           font-size="12pt"
           style="font-family:Verdana, Geneva, sans-serif">
-      area/certification
+      area/compliance
     </text>
   </g>
 </svg>
